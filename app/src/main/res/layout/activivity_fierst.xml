@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/blue">
+<TextView
+    android:layout_width="339dp"
+    android:layout_height="28dp"
+    android:layout_marginTop="70dp"
+    android:layout_marginLeft="35dp"
+    android:text="@string/calclate"
+    android:textSize="24sp"
+    android:textColor="@color/white">
+</TextView>
+<ImageView
+    android:layout_width="150dp"
+    android:layout_height="133dp"
+    android:background="@drawable/mnogougolnik"
+    android:layout_marginTop="42dp"
+    android:layout_marginLeft="130dp">
+</ImageView>
+    <EditText
+        android:layout_width="300dp"
+        android:layout_height="50dp"
+        android:background="@drawable/whitefon"
+        android:layout_marginTop="82dp"
+        android:layout_marginLeft="50dp"
+        android:hint="@string/addlogin"
+        android:textColor="@color/gray"
+        android:textSize="18sp"
+        android:paddingLeft="10dp"
+        />
+    <EditText
+        android:layout_width="300dp"
+        android:layout_height="50dp"
+        android:background="@drawable/whitefon"
+        android:layout_marginTop="30dp"
+        android:layout_marginLeft="50dp"
+        android:hint="@string/addpass"
+        android:textColor="@color/gray"
+        android:textSize="18sp"
+        android:paddingLeft="10dp"
+        />
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/buttonReg"
+        android:layout_width="330dp"
+        android:layout_height="50dp"
+        android:background="@drawable/buttongreen"
+        android:layout_marginLeft="36dp"
+        android:layout_marginTop="52dp"
+        android:textColor="@color/white"
+        android:text="@string/reg"
+        android:textSize="20sp">
+    </androidx.appcompat.widget.AppCompatButton>
+</LinearLayout>

@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/blue">
+    <TextView
+        android:layout_width="339dp"
+        android:layout_height="28dp"
+        android:layout_marginTop="22dp"
+        android:layout_marginLeft="35dp"
+        android:text="@string/calclate"
+        android:textSize="24sp"
+        android:textColor="@color/white">
+    </TextView>
+    <ImageView
+        android:layout_width="150dp"
+        android:layout_height="133dp"
+        android:background="@drawable/mnogougolnik"
+        android:layout_marginTop="42dp"
+        android:layout_marginLeft="130dp">
+    </ImageView>
+    <TextView
+        android:layout_width="196dp"
+        android:layout_height="21dp"
+        android:text="@string/rez"
+        android:textColor="@color/white"
+        android:textSize="18sp"
+        android:layout_marginTop="90dp"
+        android:layout_marginLeft="50dp">
+    </TextView>
+    <EditText
+        android:layout_width="300dp"
+        android:layout_height="50dp"
+        android:background="@drawable/whitefon"
+        android:layout_marginTop="30dp"
+        android:layout_marginLeft="50dp"
+        android:hint="@string/naz"
+        android:textColor="@color/gray"
+        android:textSize="18sp"
+        android:paddingLeft="10dp"
+        />
+    <EditText
+        android:layout_width="300dp"
+        android:layout_height="50dp"
+        android:background="@drawable/whitefon"
+        android:layout_marginTop="35dp"
+        android:layout_marginLeft="50dp"
+        android:hint="@string/rez2"
+        android:textColor="@color/gray"
+        android:textSize="18sp"
+        android:paddingLeft="100dp"
+        />
+    <androidx.appcompat.widget.AppCompatButton
+        android:layout_width="330dp"
+        android:layout_height="50dp"
+        android:background="@drawable/buttongreen"
+        android:layout_marginLeft="36dp"
+        android:layout_marginTop="52dp"
+        android:textColor="@color/white"
+        android:text="@string/reg"
+        android:textSize="20sp">
+    </androidx.appcompat.widget.AppCompatButton>
+
+
+
+
+
+
+</LinearLayout>

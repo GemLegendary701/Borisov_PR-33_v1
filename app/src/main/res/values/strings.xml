@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">Borisov_b2_v1</string>
+    <string name="calclate">Геометрический калькулятор</string>
+    <string name="addlogin">введите логин</string>
+    <string name="addpass">введите пароль</string>
+    <string name="reg">Регистрация</string>
+    <string name="raschet">Выполнить расчет</string>
+    <string name="vibor">Выбор фигуры</string>
+    <string name="vibor2">Выберите фигуру</string>
+    <string name="vvod">Введите данные для расчета</string>
+    <string name="rez">Результат вычисления</string>
+    <string name="rez2">Результат</string>
+    <string name="naz">Название выбранной фигуры</string>
+</resources>
